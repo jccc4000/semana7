@@ -1,0 +1,70 @@
+C:\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.exe
+C:\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.deps.json
+C:\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.runtimeconfig.json
+C:\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.dll
+C:\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.pdb
+C:\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfoInputs.cache
+C:\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfo.cs
+C:\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.csproj.CoreCompileInputs.cache
+C:\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.dll
+C:\Practica\PracticaDoWhile\obj\Debug\net6.0\refint\PracticaDoWhile.dll
+C:\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.pdb
+C:\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.genruntimeconfig.cache
+C:\Practica\PracticaDoWhile\obj\Debug\net6.0\ref\PracticaDoWhile.dll
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.exe
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.deps.json
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.runtimeconfig.json
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.dll
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.pdb
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfo.cs
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.dll
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\obj\Debug\net6.0\refint\PracticaDoWhile.dll
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.pdb
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.genruntimeconfig.cache
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\Practica\PracticaDoWhile\obj\Debug\net6.0\ref\PracticaDoWhile.dll
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.exe
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.deps.json
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.runtimeconfig.json
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.dll
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\bin\Debug\net6.0\PracticaDoWhile.pdb
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfo.cs
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.dll
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\obj\Debug\net6.0\refint\PracticaDoWhile.dll
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.pdb
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\obj\Debug\net6.0\PracticaDoWhile.genruntimeconfig.cache
+C:\Users\usuario\Desktop\UPN\Proyectos Lab FA\JP_PracticaDoWhile\obj\Debug\net6.0\ref\PracticaDoWhile.dll
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.exe
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.deps.json
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.runtimeconfig.json
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.dll
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.pdb
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.GeneratedMSBuildEditorConfig.editorconfig
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfoInputs.cache
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfo.cs
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.csproj.CoreCompileInputs.cache
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.dll
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\refint\PracticaDoWhile.dll
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.pdb
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.genruntimeconfig.cache
+D:\UPN\___Preparacion de clases\FUNDAMENTOS DE ALGORITMOS\Semana 07\_jp\__\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\ref\PracticaDoWhile.dll
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.exe
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.deps.json
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.runtimeconfig.json
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.dll
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\bin\Debug\net6.0\PracticaDoWhile.pdb
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.GeneratedMSBuildEditorConfig.editorconfig
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfoInputs.cache
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.AssemblyInfo.cs
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.csproj.CoreCompileInputs.cache
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.dll
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\refint\PracticaDoWhile.dll
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.pdb
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\PracticaDoWhile.genruntimeconfig.cache
+D:\cursos\fundamentos de programacion\JP_ConsoleApp5DoWhile\JP_ConsoleApp5DoWhile\obj\Debug\net6.0\ref\PracticaDoWhile.dll
